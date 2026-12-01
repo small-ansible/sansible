@@ -14,7 +14,7 @@ revision: 2.22.0.1 is ansible-core 2.22.0, Sansible revision 1.
 """
 from __future__ import annotations
 
-__version__ = "2.22.0.1"
+__version__ = "2.22.1.1"
 
-ANSIBLE_CORE_VERSION = "2.22.0"
+ANSIBLE_CORE_VERSION = "2.22.1"
 """The exact ansible-core version this Sansible release patches and is tested against."""

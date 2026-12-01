@@ -29,7 +29,7 @@ classifiers = [
 dependencies = [
     # Exact pin: the import-time patches are verified against this release.
     # .github/workflows/track-ansible-core.yml moves it forward after the full test matrix passes.
-    "ansible-core==2.22.0",
+    "ansible-core==2.22.1",
     "paramiko>=3.4",  # ssh connections from Windows controllers (sansible.core.paramiko)
     "pypsrp>=0.8",    # psrp connections to Windows targets
 ]
